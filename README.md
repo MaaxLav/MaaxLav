@@ -9,7 +9,7 @@
 
 <h2 align="left">🛠 I code with</h2>
 <p dir="auto">
-[![My Skills](https://skillicons.dev/icons?i=angular,react,js,ts,nodejs,nest,express,nextjs,mongodb,postgresql)](https://skillicons.dev)
+  <a href="https://skillicons.dev" rel="nofollow"><img src="https://camo.githubusercontent.com/d81d840ea8f3c317238db96ea24c958bb4f34a9bc47643a80ec1013bc880b5dc/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d6a732c68746d6c2c6373732c7761736d" alt="My Skills" data-canonical-src="https://skillicons.dev/icons?i=js,html,css,wasm" style="max-width: 100%;"></a>
 </p>
 
 <h2 align="left">✉️ Drop me a line</h2>
