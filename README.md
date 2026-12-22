@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Max and I'm a Front-end Jedi, from Ukraine</h2>
+<h2 align="left">Hi 👋! My name is Maksym and I'm a Front-end | Fullstack engineer, from Ukraine</h2>
 
 <div align="left">
   <img
