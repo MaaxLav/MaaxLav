@@ -8,8 +8,10 @@
 ###
 
 <h2 align="left">🛠 I code with</h2>
+<p dir="auto">
 [![My Skills](https://skillicons.dev/icons?i=angular,react,js,ts,nodejs,nest,express,nextjs,mongodb,postgresql)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
+</p>
 
 <h2 align="left">✉️ Drop me a line</h2>
 <div align="left">
